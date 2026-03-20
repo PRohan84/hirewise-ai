@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "dev": "ts-node index.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.1.7",
+    "@langchain/google-genai": "^2.1.24",
+    "@langchain/langgraph": "^1.0.7",
+    "@langchain/openai": "^1.2.0",
+    "@langchain/xai": "^1.1.0",
+    "@types/pdf-parse": "^1.1.5",
+    "dotenv": "^16.4.7",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
